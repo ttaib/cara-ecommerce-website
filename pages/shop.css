@@ -1,0 +1,29 @@
+
+.stayhome-container {
+  background: url(../assets/banner/b1.jpg) center/cover no-repeat;
+  height: 18rem;
+  text-align: center;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-style: italic;
+}
+
+.stayhome-container h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.number {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-top: 5rem;
+}
+
+.number span {
+  padding: 1.5rem 1.5rem;
+  background-color: greenyellow;
+  color: white;
+}

@@ -1,0 +1,99 @@
+/* déjà ajouté au niveau index.html? */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ajout d'important pour l'activation de l'image */
+.stayhome-container {
+  background: url(../assets/about/banner.png) center/cover no-repeat !important;
+}
+
+/* ne veut pas s'agrandir span du h2 */
+.stayhome-container h2,
+.stayhome-container h2 span {
+  text-transform: capitalize;
+}
+
+.stayhome-container span {
+  text-transform: capitalize;
+}
+
+/* whoweare */
+
+.whoweare-container {
+  padding-top: 4rem;
+  max-width: 1170px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.whoweare-part {
+  flex: 0 0 48%;
+}
+
+.whoweare-part img {
+  width: 100%;
+}
+
+.whoweare-part h2 {
+  text-transform: capitalize;
+  font-size: 3rem;
+  font-style: italic;
+}
+
+.whoweare-part p {
+  margin: 1.5rem 0;
+  font-style: italic;
+}
+
+.whoweare-part p:nth-child(2) {
+  color: grey;
+}
+
+.dot {
+  text-decoration: underline dotted;
+}
+
+.marque {
+  background-color: lightgray;
+  font-style: italic;
+}
+
+/* download */
+
+.download-container {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  /* ajout flex-direction */
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 6rem;
+}
+
+.download-part {
+  flex: 0 0 80%;
+}
+
+.download-part video {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.download-part h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  text-transform: capitalize;
+  font-style: italic;
+  font-size: 3rem;
+}
+
+.download-part span {
+  text-decoration: underline;
+  color: blue;
+  cursor: pointer;
+}

@@ -1,0 +1,133 @@
+.stayhome-container h2 {
+  text-transform: none;
+}
+
+.stayhome-container span {
+  text-transform: uppercase;
+}
+
+/* tableau */
+.table-container {
+  padding: 4rem 0;
+  max-width: 1170px;
+  margin: 0 auto;
+}
+
+.table-cart {
+  width: 100%;
+  text-align: center;
+  border-spacing: 0 1rem;
+  text-transform: capitalize;
+  font-style: italic;
+}
+
+/* taille fixe */
+.table-cart img {
+  width: 70px;
+}
+
+.table-cart thead {
+  text-align: center;
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+.table-cart thead th {
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  padding: 1rem 0;
+}
+
+.table-cart tbody {
+  padding-top: 1rem;
+}
+
+.tbody-cart i {
+  color: blue;
+}
+
+/* width et height fixe (taille fixe) */
+.bouton {
+  width: 4.5rem;
+  height: 2.8rem;
+  outline: none;
+  padding-left: 1rem;
+}
+
+/* container */
+
+.container {
+  display: flex;
+  max-width: 1170px;
+  margin: 0 auto;
+  justify-content: space-between;
+}
+
+.apply-container {
+  flex: 0 0 40%;
+}
+
+.apply-container h3 {
+  text-transform: capitalize;
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.apply-input {
+  height: 2rem;
+  width: 100%;
+  display: inline;
+  padding-left: 1rem;
+}
+
+.apply-form {
+  display: flex;
+  gap: 1rem;
+}
+
+.apply-input::placeholder {
+  text-transform: capitalize;
+}
+
+.cart-container {
+  flex: 0 0 40%;
+  border: 1px solid black;
+  padding: 1rem;
+}
+
+.cart-container h3 {
+  text-align: left;
+  text-transform: capitalize;
+  font-style: italic;
+}
+
+.cart-container table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+}
+
+.cart-container th,
+.cart-container td {
+  border: 1px solid black;
+  padding: 1rem 0.3rem;
+  text-transform: capitalize;
+  font-style: italic;
+  width: 3.5rem;
+}
+
+.apply-btn {
+  padding: 0 1rem;
+  text-transform: capitalize;
+  color: white;
+  background-color: green;
+  border: none;
+}
+
+.proced-btn {
+  padding: 1rem 1rem;
+  color: white;
+  background-color: green;
+  border: none;
+  margin-top: 1rem;
+}
