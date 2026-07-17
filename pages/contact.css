@@ -8,6 +8,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   max-width: 1170px;
   margin: 0 auto;
   padding: 4rem 0;
@@ -87,7 +88,7 @@ input::placeholder {
   font-style: italic;
 }
 
-.formulaire input:last-child{
+.formulaire input:last-child {
   align-self: flex-start;
   width: max-content;
   text-transform: capitalize;
@@ -146,6 +147,13 @@ textarea {
   text-transform: none;
 }
 
-.sign-container{
+.sign-container {
   margin-top: 4rem;
+}
+
+/* ajout de br au niveau des input */
+@media screen and (max-width: 700px) {
+  .get-container {
+    padding: 1rem;
+  }
 }

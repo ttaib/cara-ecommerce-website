@@ -1,5 +1,3 @@
-
-
 /* ajout url shop.css changement d'image */
 /* réimportation du même code */
 .stayhome-container {
@@ -18,6 +16,7 @@
 
 .blog-part {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
 }
@@ -97,4 +96,12 @@
   color: grey;
   font-style: italic;
   margin-bottom: 1rem;
+}
+
+@media screen and (max-width: 700px) {
+  .blog-flex1,
+  .blog-flex2 {
+    flex: 1 1 auto;
+    margin: 0 1rem;
+  }
 }
